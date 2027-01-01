@@ -43,7 +43,7 @@
   "devDependencies": {
     "@commitlint/cli": "21.2.3",
     "@commitlint/config-conventional": "21.2.3",
-    "@commitlint/types": "21.2.3",
+    "@commitlint/types": "21.3.0",
     "@eslint/eslintrc": "3.3.7",
     "@eslint/js": "10.0.1",
     "@gkd-kit/api": "0.9.3",
